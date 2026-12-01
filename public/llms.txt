@@ -1,0 +1,18 @@
+# Notes Maker
+
+> Notes Maker is a free, AI-powered study-note generator built by Bhavik Sakarkar and live at https://notes-maker.whosh289.workers.dev. It converts topics, rough class notes, text files, or PowerPoint decks (.pptx) into structured, textbook-standard exam-ready chapters with KaTeX derivations, concept boxes, trap alerts, and previous-year-style questions.
+
+## Canonical Pages
+- [Home & Note Generator](https://notes-maker.whosh289.workers.dev/): Generate, refine, print, and export exam-ready study chapters from topics, notes, or `.pptx` slides.
+- [Saved Notes](https://notes-maker.whosh289.workers.dev/notes): Reopen, print, or manage study chapters saved privately in local browser storage.
+
+## Key Capabilities
+- **Structured Study Chapters**: Turns rough notes or `.pptx` slides into organized textbook-grade study sheets.
+- **Step-by-Step KaTeX Derivations**: Renders mathematical and scientific formulas clearly for revision and printing.
+- **Trap Alerts & Concept Boxes**: Flags common exam mistakes and highlights core definitions.
+- **Private Local Storage & PDF Export**: Notes are saved locally on-device with zero tracking and clean print-to-PDF support.
+
+## Author & Attribution
+- **Built by**: Bhavik Sakarkar (Student developer & vibe coder)
+- **Portfolio**: https://bhavik-sakarkar-portfolio.pages.dev
+- **GitHub**: https://github.com/whosh289-dotcom

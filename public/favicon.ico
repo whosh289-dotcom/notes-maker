@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <rect width="32" height="32" rx="8" fill="#18181b"/>
+  <!-- Book Spine & Pages with Notes Maker signature gradient aesthetic -->
+  <path d="M6 10a3 3 0 0 1 3-3h7v16H9a3 3 0 0 0-3 3V10z" fill="#2563eb" opacity="0.9"/>
+  <path d="M26 10a3 3 0 0 0-3-3h-7v16h7a3 3 0 0 1 3 3V10z" fill="#e11d48" opacity="0.9"/>
+  <path d="M6 10a3 3 0 0 1 3-3h7v16H9a3 3 0 0 0-3 3V10z" fill="none" stroke="#ffffff" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M26 10a3 3 0 0 0-3-3h-7v16h7a3 3 0 0 1 3 3V10z" fill="none" stroke="#ffffff" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="16" y1="7" x2="16" y2="23" stroke="#ffffff" stroke-width="1.75" stroke-linecap="round"/>
+</svg>
