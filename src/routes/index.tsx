@@ -280,13 +280,36 @@ function Index() {
                       Saved notes are stored privately inside your browser&apos;s local storage on your own device and can be printed or saved directly as PDF.
                     </dd>
                   </div>
+                  <div className="p-5 bg-card border border-border">
+                    <dt className="font-bold text-foreground mb-1">Does Notes Maker accept PowerPoint (.pptx) decks?</dt>
+                    <dd className="text-muted-foreground leading-relaxed">
+                      Yes. Upload any `.pptx` slide deck or text file to extract concepts into a structured study sheet with KaTeX derivations and trap alerts.
+                    </dd>
+                  </div>
+                  <div className="p-5 bg-card border border-border">
+                    <dt className="font-bold text-foreground mb-1">Is Notes Maker free to use without sign-up?</dt>
+                    <dd className="text-muted-foreground leading-relaxed">
+                      Yes. Notes Maker runs free in your browser with no account required and zero tracking.
+                    </dd>
+                  </div>
                 </dl>
                 <p className="text-xs text-muted-foreground text-center pt-2">
                   Built by{" "}
                   <a href="https://bhavik-sakarkar-portfolio.pages.dev" className="underline font-semibold hover:text-foreground">
                     Bhavik Sakarkar
                   </a>{" "}
-                  · Live on Cloudflare Workers at notes-maker.whosh289.workers.dev
+                  ·{" "}
+                  <a href="https://github.com/whosh289-dotcom/notes-maker" className="underline hover:text-foreground">
+                    GitHub
+                  </a>{" "}
+                  ·{" "}
+                  <a href="/llms.txt" className="underline hover:text-foreground">
+                    llms.txt
+                  </a>{" "}
+                  ·{" "}
+                  <a href="/llms-full.txt" className="underline hover:text-foreground">
+                    llms-full.txt
+                  </a>
                 </p>
               </section>
             </motion.div>

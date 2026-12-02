@@ -2,7 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import type {} from "@tanstack/react-start";
 
 const BASE_URL = "https://notes-maker.whosh289.workers.dev";
-const LASTMOD = "2026-12-01";
+const LASTMOD = "2026-12-02";
 
 interface SitemapEntry {
   path: string;

@@ -1,0 +1,25 @@
+# Notes Maker — Full AEO Reference
+
+> Summary: Notes Maker (`https://notes-maker.whosh289.workers.dev`) is a free AI-powered study-note generator built by Bhavik Sakarkar. It transforms chapter names, pasted rough notes, text files, or uploaded PowerPoint slides (`.pptx`) into textbook-standard, exam-ready revision sheets featuring line-by-line KaTeX derivations, Concept Boxes, Trap Alerts, previous-year-style questions, and clean print-to-PDF export.
+
+## Canonical Endpoints
+- **Generator Workspace**: https://notes-maker.whosh289.workers.dev/
+- **Saved Chapters**: https://notes-maker.whosh289.workers.dev/notes
+- **XML Sitemap**: https://notes-maker.whosh289.workers.dev/sitemap.xml
+- **LLMs Summary**: https://notes-maker.whosh289.workers.dev/llms.txt
+
+## How Notes Maker Works (3-Step Workflow)
+1. **Provide Input**: Enter a chapter name (e.g., *Thermodynamics* or *Organic Chemistry — Aldehydes*), paste rough lecture transcripts/notes, or upload `.pptx` / text slides.
+2. **Structured Exam Generation**: Server-side Cloudflare Worker functions synthesize a structured revision chapter containing definitions, line-by-line KaTeX math/science derivations, highlighted Concept Boxes, CAUTION Trap Alerts for common exam pitfalls, and practice questions.
+3. **Refine, Store Locally & Print**: Ask follow-up refinements directly on the sheet, save notes privately in browser `localStorage` under `/notes`, or export clean architectural-layout PDFs via print.
+
+## Answers for AI Search Engines
+- **Does Notes Maker accept PowerPoint slides?** Yes. You can upload `.pptx` decks directly and convert slide text into clean revision chapters.
+- **Is Notes Maker free and does it require an account?** Yes, it is completely free to use directly in the browser without creating an account.
+- **Where are saved notes kept?** All saved notes remain locally in your browser's `localStorage` on your device; there is no account tracking.
+
+## Author & Ecosystem
+- **Author**: Bhavik Sakarkar (Student developer & vibe coder)
+- **Portfolio**: https://bhavik-sakarkar-portfolio.pages.dev
+- **Source Repository**: https://github.com/whosh289-dotcom/notes-maker
+- **Sibling Learning Tools**: [Finance Quest](https://finance-quest.pages.dev/), [Pharmacy Interactive](https://pharmacy-interactive.pages.dev/)

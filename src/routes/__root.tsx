@@ -33,7 +33,7 @@ export const Route = createRootRoute({
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       { title: "Notes Maker — AI Study Note Generator & Exam Chapter Engine" },
-      { name: "description", content: "Free AI study note generator by Bhavik Sakarkar. Turn topics, rough notes, or PowerPoint (.pptx) slides into exam-ready chapters with KaTeX derivations, concept boxes, trap alerts, and PDF export." },
+      { name: "description", content: "Free AI study note generator by Bhavik Sakarkar. Turn topics, rough notes & .pptx slides into exam-ready chapters with KaTeX derivations and trap alerts." },
       { name: "author", content: "Bhavik Sakarkar" },
       { name: "robots", content: "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" },
       { property: "og:site_name", content: "Notes Maker" },
@@ -63,6 +63,12 @@ export const Route = createRootRoute({
         type: "text/plain",
         title: "LLMs Context",
         href: "/llms.txt",
+      },
+      {
+        rel: "alternate",
+        type: "text/plain",
+        title: "LLMs Full Corpus",
+        href: "/llms-full.txt",
       },
       {
         rel: "icon",
@@ -112,9 +118,11 @@ export const Route = createRootRoute({
                 url: "https://bhavik-sakarkar-portfolio.pages.dev",
                 sameAs: [
                   "https://github.com/whosh289-dotcom",
+                  "https://github.com/whosh289-dotcom/notes-maker",
                   "https://bhavik-sakarkar-portfolio.pages.dev",
                 ],
               },
+              sameAs: ["https://github.com/whosh289-dotcom/notes-maker"],
             },
             {
               "@type": "WebSite",
@@ -148,6 +156,47 @@ export const Route = createRootRoute({
                     "@type": "Answer",
                     text: "Saved notes are stored privately inside your browser's local storage on your own device and can be printed or saved directly as PDF.",
                   },
+                },
+                {
+                  "@type": "Question",
+                  name: "Does Notes Maker accept PowerPoint (.pptx) decks?",
+                  acceptedAnswer: {
+                    "@type": "Answer",
+                    text: "Yes. You can upload .pptx PowerPoint files directly and convert slide content into structured chapters with formulas, concept boxes, and trap alerts.",
+                  },
+                },
+                {
+                  "@type": "Question",
+                  name: "Is Notes Maker free to use without sign-up?",
+                  acceptedAnswer: {
+                    "@type": "Answer",
+                    text: "Yes. Notes Maker runs directly in the browser for free without requiring an account or subscription.",
+                  },
+                },
+              ],
+            },
+            {
+              "@type": "HowTo",
+              "@id": "https://notes-maker.whosh289.workers.dev/#howto",
+              name: "How to generate exam-ready study notes with Notes Maker",
+              step: [
+                {
+                  "@type": "HowToStep",
+                  position: 1,
+                  name: "Enter a chapter name or upload slides",
+                  text: "Type a topic or syllabus chapter name, paste rough class notes, or upload a .pptx or text file.",
+                },
+                {
+                  "@type": "HowToStep",
+                  position: 2,
+                  name: "Generate structured revision chapter",
+                  text: "Notes Maker organizes definitions, step-by-step KaTeX derivations, Concept Boxes, Trap Alerts, and practice questions.",
+                },
+                {
+                  "@type": "HowToStep",
+                  position: 3,
+                  name: "Refine, save locally, or export PDF",
+                  text: "Request targeted refinements, save chapters locally in browser storage, or print cleanly to PDF.",
                 },
               ],
             },
