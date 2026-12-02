@@ -52,6 +52,7 @@ export const Route = createRootRoute({
       { name: "google-site-verification", content: "aSH94K901T9yxSxHWnoP88D_exEuAlXMi2A6PLlMqo0" },
       { name: "google-site-verification", content: "K2iOdhhxbD46DTYmcah63XfYKlZEsbhFY-d0JGiNsdU" },
       { name: "google-site-verification", content: "y3AhwapDh_X-M0__tnlQNungG0NIlCqY4Yb3Hijxhqk" },
+      { name: "google-site-verification", content: "7XezL_JF9zytHyTd9dO3TIDZ099NLYS3AqYSd5gmsc8" },
       { name: "msvalidate.01", content: "298B68D4FEB19B871DB381DC1884545B" },
       { httpEquiv: "X-Content-Type-Options", content: "nosniff" },
       { httpEquiv: "Content-Security-Policy", content: "default-src 'self'; script-src 'self' 'wasm-unsafe-eval' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net; font-src 'self' data: https://fonts.gstatic.com https://cdn.jsdelivr.net; img-src 'self' data: blob: https:; connect-src 'self' https: data: blob:; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; frame-ancestors 'self';" },
