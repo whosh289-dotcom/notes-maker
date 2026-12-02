@@ -266,6 +266,25 @@ function Index() {
 
               {/* FAQ & Attribution for Search Engines */}
               <section aria-labelledby="nm-faq-title" className="max-w-3xl mx-auto mt-14 space-y-6 border-t border-border pt-10 print:hidden">
+                <div className="overflow-x-auto bg-card border border-border p-4">
+                  <h2 className="font-bold text-base text-foreground mb-2">What Notes Maker generates</h2>
+                  <table aria-label="Notes Maker inputs and study sheet capabilities" className="w-full text-xs text-left border-collapse">
+                    <thead>
+                      <tr className="border-b border-border text-foreground">
+                        <th className="py-1.5 pr-3">Input</th>
+                        <th className="py-1.5 pr-3">Generated Study Elements</th>
+                        <th className="py-1.5">Storage &amp; Export</th>
+                      </tr>
+                    </thead>
+                    <tbody className="text-muted-foreground">
+                      <tr className="border-b border-border/50">
+                        <td className="py-1.5 pr-3 font-medium text-foreground">Chapter Name, Rough Notes, .txt, or .pptx</td>
+                        <td className="py-1.5 pr-3">KaTeX Derivations, Concept Boxes, Trap Alerts, PYQs</td>
+                        <td className="py-1.5">Local browser storage (/notes) &amp; Print/PDF</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
                 <h2 id="nm-faq-title" className="font-bold text-xl text-foreground">Frequently asked questions</h2>
                 <dl className="space-y-4 text-sm">
                   <div className="p-5 bg-card border border-border">
@@ -309,6 +328,14 @@ function Index() {
                   ·{" "}
                   <a href="/llms-full.txt" className="underline hover:text-foreground">
                     llms-full.txt
+                  </a>{" "}
+                  · More tools:{" "}
+                  <a href="https://pharmacy-interactive.pages.dev" className="underline hover:text-foreground">
+                    Pharmacy Interactive
+                  </a>{" "}
+                  ·{" "}
+                  <a href="https://finance-quest.pages.dev" className="underline hover:text-foreground">
+                    Finance Quest
                   </a>
                 </p>
               </section>
